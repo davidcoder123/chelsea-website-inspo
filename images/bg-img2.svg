@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 900 116" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <rect id="Artboard1" x="0" y="0" width="900" height="115.62" style="fill:none;"/>
+    <g id="Artboard11" serif:id="Artboard1">
+        <g transform="matrix(-1,0,-0,-1,900,115.620445)">
+            <path d="M0,80L6.3,82.8C12.7,85.7 25.3,91.3 37.8,91.2C50.3,91 62.7,85 75.2,85.5C87.7,86 100.3,93 112.8,91.8C125.3,90.7 137.7,81.3 150.2,79.7C162.7,78 175.3,84 187.8,85.2C200.3,86.3 212.7,82.7 225.2,81.3C237.7,80 250.3,81 262.8,82C275.3,83 287.7,84 300.2,87.2C312.7,90.3 325.3,95.7 337.8,97.5C350.3,99.3 362.7,97.7 375.2,94.3C387.7,91 400.3,86 412.8,83.7C425.3,81.3 437.7,81.7 450,85.8C462.3,90 474.7,98 487.2,100.5C499.7,103 512.3,100 525,94.7C537.7,89.3 550.3,81.7 562.8,78.8C575.3,76 587.7,78 600.2,79C612.7,80 625.3,80 637.8,81.2C650.3,82.3 662.7,84.7 675.2,88.2C687.7,91.7 700.3,96.3 712.8,99.5C725.3,102.7 737.7,104.3 750.2,100C762.7,95.7 775.3,85.3 787.8,83.3C800.3,81.3 812.7,87.7 825.2,92.8C837.7,98 850.3,102 862.8,101.8C875.3,101.7 887.7,97.3 893.8,95.2L900,93L900,0L0,0L0,80Z" style="fill:rgb(245,158,11);fill-rule:nonzero;"/>
+        </g>
+    </g>
+</svg>
