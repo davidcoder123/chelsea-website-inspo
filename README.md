@@ -1,6 +1,6 @@
 # Chelsea FC Inspired Website ⚽🔵
 
-A modern, responsive fan website dedicated to Chelsea FC, built using clean HTML and CSS. This project showcases club information, a sleek user interface, and interactive dropdown elements.
+A modern, responsive fan website dedicated to Chelsea FC, built using clean HTML and Tailwind CSS. This project showcases club information, a sleek user interface, and interactive dropdown elements.
 
 ## 🚀 Features
 
